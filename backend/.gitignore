@@ -1,0 +1,5 @@
+.env
+node_modules/
+package-lock.jsn
+.Ds_Store
+dist
